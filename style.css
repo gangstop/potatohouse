@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: darkblue;
+    color: white;
+    font-family: sans-serif;
+}
+.banner{
+    background-color: lightblue;
+    background: url(flat-lay-assortment-fresh-vegetables.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner h1{
+    font-size: 35px;
+}
+header{
+    letter-spacing: 2px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+}
+header a{
+    font-size: 27px;
+    letter-spacing: 15px;
+    text-decoration: none;
+    color: white;
+}
+nav{
+    background-color: pink;
+    padding: 0px 50px;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+
+}
+nav a{
+    letter-spacing: 2px;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+nav a:hover{
+    background-color: white;
+    color: pink;
+}
+footer{
+    background-color: black;
+    font-size: 15px;
+    padding: 7px;
+    display: flex;
+    justify-content: center;
+}
+
+
